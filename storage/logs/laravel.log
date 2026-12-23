@@ -1,0 +1,68 @@
+[2026-12-22 14:36:58] production.ERROR: The C:\xampp\htdocs\pegadaian-mohan\bootstrap\cache directory must be present and writable. {"exception":"[object] (Exception(code: 0): The C:\\xampp\\htdocs\\pegadaian-mohan\\bootstrap\\cache directory must be present and writable. at C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php:181)
+[stacktrace]
+#0 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(135): Illuminate/Foundation/PackageManifest->write(Array)
+#1 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(111): Illuminate/Foundation/PackageManifest->build()
+#2 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(93): Illuminate/Foundation/PackageManifest->getManifest()
+#3 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(82): Illuminate/Foundation/PackageManifest->config('aliases')
+#4 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/RegisterFacades.php(25): Illuminate/Foundation/PackageManifest->aliases()
+#5 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(356): Illuminate/Foundation/Bootstrap/RegisterFacades->bootstrap(Object(Illuminate/Foundation/Application))
+#6 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(524): Illuminate/Foundation/Application->bootstrapWith(Array)
+#7 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(208): Illuminate/Foundation/Console/Kernel->bootstrap()
+#8 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1239): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#9 C:/xampp/htdocs/pegadaian-mohan/artisan(13): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#10 {main}
+"} 
+[2026-12-22 14:37:56] production.ERROR: The C:\xampp\htdocs\pegadaian-mohan\bootstrap\cache directory must be present and writable. {"exception":"[object] (Exception(code: 0): The C:\\xampp\\htdocs\\pegadaian-mohan\\bootstrap\\cache directory must be present and writable. at C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php:181)
+[stacktrace]
+#0 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(135): Illuminate/Foundation/PackageManifest->write(Array)
+#1 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(111): Illuminate/Foundation/PackageManifest->build()
+#2 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(93): Illuminate/Foundation/PackageManifest->getManifest()
+#3 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/PackageManifest.php(82): Illuminate/Foundation/PackageManifest->config('aliases')
+#4 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/RegisterFacades.php(25): Illuminate/Foundation/PackageManifest->aliases()
+#5 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(356): Illuminate/Foundation/Bootstrap/RegisterFacades->bootstrap(Object(Illuminate/Foundation/Application))
+#6 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(524): Illuminate/Foundation/Application->bootstrapWith(Array)
+#7 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(208): Illuminate/Foundation/Console/Kernel->bootstrap()
+#8 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1239): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#9 C:/xampp/htdocs/pegadaian-mohan/artisan(13): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#10 {main}
+"} 
+[2026-12-22 14:40:33] local.ERROR: Call to undefined method Illuminate\Foundation\Console\Kernel::inspire() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\Foundation\\Console\\Kernel::inspire() at C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:365)
+[stacktrace]
+#0 C:/xampp/htdocs/pegadaian-mohan/routes/console.php(5): Illuminate/Support/Facades/Facade::__callStatic('inspire', Array)
+#1 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(553): require('C://xampp//htdocs...')
+#2 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(533): Illuminate/Foundation/Console/Kernel->discoverCommands()
+#3 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(208): Illuminate/Foundation/Console/Kernel->bootstrap()
+#4 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1239): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#5 C:/xampp/htdocs/pegadaian-mohan/artisan(13): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#6 {main}
+"} 
+[2026-12-22 14:40:33] local.ERROR: Call to undefined method Illuminate\Foundation\Console\Kernel::inspire() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\Foundation\\Console\\Kernel::inspire() at C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:365)
+[stacktrace]
+#0 C:/xampp/htdocs/pegadaian-mohan/routes/console.php(5): Illuminate/Support/Facades/Facade::__callStatic('inspire', Array)
+#1 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(553): require('C://xampp//htdocs...')
+#2 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(533): Illuminate/Foundation/Console/Kernel->discoverCommands()
+#3 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(208): Illuminate/Foundation/Console/Kernel->bootstrap()
+#4 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1239): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#5 C:/xampp/htdocs/pegadaian-mohan/artisan(13): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#6 {main}
+"} 
+[2026-12-22 14:41:22] local.ERROR: Call to undefined method Illuminate\Foundation\Console\Kernel::inspire() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\Foundation\\Console\\Kernel::inspire() at C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:365)
+[stacktrace]
+#0 C:/xampp/htdocs/pegadaian-mohan/routes/console.php(5): Illuminate/Support/Facades/Facade::__callStatic('inspire', Array)
+#1 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(553): require('C://xampp//htdocs...')
+#2 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(533): Illuminate/Foundation/Console/Kernel->discoverCommands()
+#3 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(208): Illuminate/Foundation/Console/Kernel->bootstrap()
+#4 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1239): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#5 C:/xampp/htdocs/pegadaian-mohan/artisan(13): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#6 {main}
+"} 
+[2026-12-22 14:41:28] local.ERROR: Call to undefined method Illuminate\Foundation\Console\Kernel::inspire() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\Foundation\\Console\\Kernel::inspire() at C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:365)
+[stacktrace]
+#0 C:/xampp/htdocs/pegadaian-mohan/routes/console.php(5): Illuminate/Support/Facades/Facade::__callStatic('inspire', Array)
+#1 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(553): require('C://xampp//htdocs...')
+#2 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(533): Illuminate/Foundation/Console/Kernel->discoverCommands()
+#3 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(208): Illuminate/Foundation/Console/Kernel->bootstrap()
+#4 C:/xampp/htdocs/pegadaian-mohan/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1239): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#5 C:/xampp/htdocs/pegadaian-mohan/artisan(13): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#6 {main}
+"} 
