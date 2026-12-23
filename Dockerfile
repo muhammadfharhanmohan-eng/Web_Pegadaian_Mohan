@@ -46,5 +46,6 @@ RUN setcap CAP_NET_BIND_SERVICE=+eip /usr/local/bin/frankenphp \
     SERVER_NAME=:${PORT:-8080}
 
 USER www-data
-
+RUN mkdir -p storage/framework/{sessions,views,cache} bootstrap/cache \
+    && chmod -R 775 storage bootstrap/cache
 CMD ["sh", "-c", "php -S 0.0.0.0:${PORT:-8080} -t /app/public"]
