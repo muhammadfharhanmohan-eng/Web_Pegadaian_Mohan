@@ -47,4 +47,4 @@ RUN setcap CAP_NET_BIND_SERVICE=+eip /usr/local/bin/frankenphp \
 
 USER www-data
 
-CMD ["sh", "-c", "frankenphp run --config /etc/frankenphp/Caddyfile --adapter caddyfile"]
+CMD ["sh", "-c", "php -S 0.0.0.0:${PORT:-8080} -t /app/public"]
