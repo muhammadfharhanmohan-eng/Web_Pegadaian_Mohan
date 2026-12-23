@@ -37,15 +37,14 @@ COPY --chown=www-data:www-data Caddyfile /etc/frankenphp/Caddyfile
 RUN setcap CAP_NET_BIND_SERVICE=+eip /usr/local/bin/frankenphp \
     && chown -R www-data:www-data /config/caddy /data/caddy
 
-    APP_ENV=production \
+   ENV APP_ENV=production \
     APP_DEBUG=false \
     LOG_CHANNEL=stderr \
     CACHE_STORE=array \
     SESSION_DRIVER=cookie \
-    QUEUE_CONNECTION=sync
+    QUEUE_CONNECTION=sync \
+    SERVER_NAME=:${PORT:-8080}
 
 USER www-data
-
-ENV SERVER_NAME=:${PORT:-8080}
 
 CMD ["sh", "-c", "frankenphp run --config /etc/frankenphp/Caddyfile --adapter caddyfile"]
